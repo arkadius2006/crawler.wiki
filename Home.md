@@ -8,17 +8,22 @@
 1. cd to directory containing artifact:
 
 cd crawler/target
+
 ls
+
 crawler-1.0-SNAPSHOT.jar
 
 2. Create application configuration file e.g.
 
-    cat crawler.properties
+cat crawler.properties
 
-    crawler.start-url=http://alvinalexander.com/blog/post/java/java-how-read-from-url-string-text
-    crawler.thread-count=10
-    crawler.search-depth=2
-    crawler.top-limit=100
+crawler.start-url=http://alvinalexander.com/blog/post/java/java-how-read-from-url-string-text
+
+crawler.thread-count=10
+
+crawler.search-depth=2
+
+crawler.top-limit=100
 
 You can find configuration example under src/main/resources/crawler.properties
 
