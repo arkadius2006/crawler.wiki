@@ -31,3 +31,5 @@ You can find configuration example under src/main/resources/crawler.properties
 java -jar crawler-1.0-SNAPSHOT.jar crawler.properties
 
 Application will print output to stdout
+
+4. Application uses two libraries: jsoup and loj4j, they are copied by maven into dependent-jars/ directory, this directory is added to classpath in manifest file of crawler.jar. So java locates them automatically when you run the above java command. However it could be an issue when e.g. crawler.jar is copied into another place without dependent-jars. But this is mostly a deployment issue.
